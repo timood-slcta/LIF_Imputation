@@ -91,8 +91,9 @@ def load_year(year: int, data_dir: Path, mask_dir: Path) -> tuple[pd.DataFrame, 
     # experiments, but take scoring truth from the requested raw df_YEAR.csv.
     # The raw and masked exports differ slightly in row coverage, so retain
     # their key intersection and report the coverage in the run manifest.
-    predictors = [c for c in masks.columns if c not in (*KEYS, *TARGETS, *MASK_COLUMNS)]
-    joined = masks[list(KEYS) + predictors + list(MASK_COLUMNS)].merge(
+    predictors = [c for c in masks.columns if c not in (*KEYS, *TARGETS) and not c.startswith("is_ref_")]
+    mask_columns = [c for c in masks.columns if c.startswith("is_ref_")]
+    joined = masks[list(KEYS) + predictors + mask_columns].merge(
         raw[list(KEYS) + list(TARGETS)], on=list(KEYS), how="inner", validate="one_to_one"
     )
     logging.info("%s: raw=%d, mask=%d, aligned=%d", year, len(raw), len(masks), len(joined))
@@ -159,8 +160,8 @@ def _hierarchical_target_encoding(frame: pd.DataFrame, target: pd.Series, observ
 
 def make_features(frame: pd.DataFrame, target: str, mask_col: str, encoding: str) -> pd.DataFrame:
     """Prepare predictors without identifiers, masks, or any target values."""
-    excluded = set(KEYS) | set(TARGETS) | set(MASK_COLUMNS) | {"incref", "simplif", "cible"}
-    cols = [c for c in frame.columns if c not in excluded]
+    excluded = set(KEYS) | set(TARGETS) | {"incref", "simplif", "cible"}
+    cols = [c for c in frame.columns if c not in excluded and not c.startswith("is_ref_")]
     cats = _categorical_columns(frame, cols)
     X = frame[cols].copy()
     if encoding == "no_encoding":
@@ -384,7 +385,7 @@ def main() -> None:
     parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     parser.add_argument("--mask-dir", type=Path, default=DEFAULT_MASK_DIR)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "results")
-    parser.add_argument("--mask-number", type=int, default=1, choices=range(1, 7))
+    parser.add_argument("--mask-number", type=int, default=1)
     parser.add_argument("--years", nargs="+", type=int, default=list(YEARS))
     parser.add_argument("--targets", nargs="+", choices=TARGETS, default=list(TARGETS))
     parser.add_argument("--methods", nargs="+", default=None)

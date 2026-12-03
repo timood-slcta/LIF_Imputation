@@ -62,7 +62,7 @@ def main() -> None:
     parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     parser.add_argument("--mask-dir", type=Path, default=DEFAULT_MASK_DIR)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "results")
-    parser.add_argument("--mask-number", type=int, default=1, choices=range(1, 7))
+    parser.add_argument("--mask-number", type=int, default=1)
     parser.add_argument("--years", nargs="+", type=int, default=list(YEARS))
     parser.add_argument("--targets", nargs="+", choices=TARGETS, default=list(TARGETS))
     parser.add_argument("--log-level", default="INFO")
