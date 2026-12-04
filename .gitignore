@@ -1,5 +1,6 @@
-results/
+results/*
+!results/summary/
 data/masks_random/
 __pycache__/
-__pychache__/
 .venv
+.DS_Store
