@@ -1,32 +1,30 @@
-# Python Imputation Benchmark on forest attributes
+# Imputation benchmark on forest tree attributes
 
-This project is a benchmark for an imputation project.  
- It allows multiple imputation algorithm and different encoding on three target variables: Height, Radius Increase on 5 years and Volume.  
-  
- ## Générer de nouveaux masques
+Goal: impute `htot` (height), `ir5` (5-year radius increment) and `v` (volume, computed from
+`htot` and `ir5`) on simplified trees, using complete trees as references.
 
-Règle : un seul arbre complet (référence, `1`) par groupe `npp`, `ess`, `dimess_2` ; les autres sont à imputer (`0`).
+## Layout
 
-    python make_masks.py --n-masks 10 --seed 43
-    python run_one_hot.py --mask-dir data/masks_random --mask-number 3 --output-dir results/mask_3
+| File | Role |
+|---|---|
+| `config.py` | variables and types, groups, hierarchies, models |
+| `src/data.py` | loading and mask alignment |
+| `src/masks.py` | one complete tree per `npp`, `ess`, `dimess_2` |
+| `src/encoding.py` | no encoding, one-hot, hierarchical target encoding |
+| `src/rules.py` | nearest tree, rule of three, group means |
+| `src/methods.py` | constant, iterative and HyperImpute methods |
+| `src/metrics.py` | scores on masked trees |
+| `run_benchmark.py` | single entry point, restartable |
+| `make_figures.py` | error, distribution and residual figures |
+| `studies/` | one script per method question (coverage, smoothing) |
+| `docs/` | method notes and known issues |
 
-## Run benchmark 
+## Reproduce
 
-Necessary python library:  numpy pandas scikit-learn matplotlib seaborn hyperimpute
-
-### Files to run: 
-
-run_no_encoding.py
-run_one_hot.py
-run_target_encoding_individual.py 
-run target_rules.py 
-
-plot_results.py 
-
-  
-
-  
-  
-  
-
-
+    pip install -r requirements.txt
+    python -m src.masks --n-masks 8
+    python run_benchmark.py --years 2005 --masks 1 2 3
+    python make_figures.py
+    python -m studies.coverage
+    python -m studies.smoothing
+    python -m unittest discover -s tests -t .

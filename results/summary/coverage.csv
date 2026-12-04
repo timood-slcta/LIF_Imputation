@@ -1,0 +1,178 @@
+year,hierarchy,role,level,name,share
+2005,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2005,npp > ess > dimess_2,reference trees,2,npp + ess,69.8359036693763
+2005,npp > ess > dimess_2,reference trees,1,npp,27.88877915368837
+2005,npp > ess > dimess_2,reference trees,0,global mean,2.275317176935349
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,87.9532130457055
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,5.595082247139849
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,4.16927542831123
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,2.248278217314588
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.028459217940690992
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.002845921794069099
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,4,ser_86 + pro_psg + pro_nm + espar,0.002845921794069099
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,47.181493580490766
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,24.59165843652663
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,10.692851173744588
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.445111296816835
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,5.177391172225176
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,3.40347944997341
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.489022259363367
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,1,ser_86,0.015194104687381296
+2005,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,2,ser_86 + pro_psg,0.003798526171845324
+2005,regn,masked trees,1,regn,100.0
+2005,regn,reference trees,1,regn,99.99620147382815
+2005,regn,reference trees,0,global mean,0.003798526171845324
+2006,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2006,npp > ess > dimess_2,reference trees,2,npp + ess,69.50314106225014
+2006,npp > ess > dimess_2,reference trees,1,npp,28.437083571292593
+2006,npp > ess > dimess_2,reference trees,0,global mean,2.0597753664572624
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,86.45335608646188
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,6.348122866894198
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,4.246302616609784
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,2.8782707622298065
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.03981797497155859
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.02844141069397042
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,4,ser_86 + pro_psg + pro_nm + espar,0.005688282138794084
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,45.70721492480487
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,24.606891300209405
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,11.284980011422045
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.386255473063012
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,5.707214924804874
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,3.792118789263278
+2006,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.5153245764325147
+2006,regn,masked trees,1,regn,100.0
+2006,regn,reference trees,1,regn,99.996192651818
+2006,regn,reference trees,0,global mean,0.003807348181991243
+2007,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2007,npp > ess > dimess_2,reference trees,2,npp + ess,70.55240349472658
+2007,npp > ess > dimess_2,reference trees,1,npp,27.564481882418463
+2007,npp > ess > dimess_2,reference trees,0,global mean,1.8831146228549551
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,85.8795362225271
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,6.418637182901568
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,4.53016974685928
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,3.0963333602345786
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.0403518682915019
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.018830871869367553
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,4,ser_86 + pro_psg + pro_nm + espar,0.01614074731660076
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,46.075394200981584
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,25.002610602527064
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,10.571199832921438
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.372341536426608
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,5.868634480838177
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,3.5713042570225206
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.535034285913189
+2007,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,1,ser_86,0.0034808033694176616
+2007,regn,masked trees,1,regn,100.0
+2007,regn,reference trees,1,regn,99.98607678652233
+2007,regn,reference trees,0,global mean,0.013923213477670646
+2008,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2008,npp > ess > dimess_2,reference trees,2,npp + ess,69.8226197695573
+2008,npp > ess > dimess_2,reference trees,1,npp,28.384627046694966
+2008,npp > ess > dimess_2,reference trees,0,global mean,1.7927531837477257
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,85.07491051914732
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,6.743530455164549
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,4.7258560070951185
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,3.329004466123975
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.06651674004624497
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.041177029552437364
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,4,ser_86 + pro_psg + pro_nm + espar,0.019004782870355705
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,44.072164948453604
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,25.48135233474833
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,11.355366889023651
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.678896300788357
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,5.87477258944815
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,3.9304123711340204
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.5880836870830806
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,1,ser_86,0.015160703456640388
+2008,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,2,ser_86 + pro_psg,0.003790175864160097
+2008,regn,masked trees,1,regn,100.0
+2008,regn,reference trees,1,regn,99.99620982413585
+2008,regn,reference trees,0,global mean,0.003790175864160097
+2009,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2009,npp > ess > dimess_2,reference trees,2,npp + ess,71.22369084073026
+2009,npp > ess > dimess_2,reference trees,1,npp,26.939028644521105
+2009,npp > ess > dimess_2,reference trees,0,global mean,1.8372805147486337
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,86.40508313735198
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,6.254899533770682
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,4.332219334076
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,2.871642530016091
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.07632957874324381
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.05982588604200189
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,43.552075661847354
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,25.997131671770223
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,11.477189038334819
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.418892205124229
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,5.918834063335788
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,4.186208767781697
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.441916353347029
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,2,ser_86 + pro_psg,0.003876119229427497
+2009,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,1,ser_86,0.003876119229427497
+2009,regn,masked trees,1,regn,100.0
+2009,regn,reference trees,1,regn,99.99224776154114
+2009,regn,reference trees,0,global mean,0.007752238458854994
+2010,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2010,npp > ess > dimess_2,reference trees,2,npp + ess,69.73593403799353
+2010,npp > ess > dimess_2,reference trees,1,npp,28.36075696487596
+2010,npp > ess > dimess_2,reference trees,0,global mean,1.9033089971305075
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,87.2359667986414
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,5.762003336214
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,4.268746106075527
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,2.5785316638864884
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.08039069879614928
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.07235162891653436
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,4,ser_86 + pro_psg + pro_nm + espar,0.0020097674699037322
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,44.5207220950928
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,26.028840216483236
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,10.460934946060805
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.7984817115251905
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,6.01140532490647
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,3.886527913987868
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.2858232537866405
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,1,ser_86,0.0036322690784933347
+2010,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,2,ser_86 + pro_psg,0.0036322690784933347
+2010,regn,masked trees,1,regn,100.0
+2010,regn,reference trees,1,regn,99.9963677309215
+2010,regn,reference trees,0,global mean,0.0036322690784933347
+2011,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2011,npp > ess > dimess_2,reference trees,2,npp + ess,70.2108390088393
+2011,npp > ess > dimess_2,reference trees,1,npp,28.09737719171135
+2011,npp > ess > dimess_2,reference trees,0,global mean,1.6917837994493552
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,86.84645462974161
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,6.201878502035716
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,4.160116096263152
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,2.664570484137542
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.07860684484218164
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.04837344297980409
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,44.23996522243153
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,25.93464715258658
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,10.998406028111868
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.531517171424432
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,5.774525431096943
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,4.050137661208521
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.4635560063758875
+2011,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,1,ser_86,0.007245326764237068
+2011,regn,masked trees,1,regn,100.0
+2011,regn,reference trees,1,regn,99.99637733661788
+2011,regn,reference trees,0,global mean,0.003622663382118534
+2012,npp > ess > dimess_2,masked trees,3,npp + ess + dimess_2,100.0
+2012,npp > ess > dimess_2,reference trees,2,npp + ess,70.97674747331966
+2012,npp > ess > dimess_2,reference trees,1,npp,27.341154851933
+2012,npp > ess > dimess_2,reference trees,0,global mean,1.682097674747332
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,87.15855511826365
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,5.979425632233176
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,3.697930873241632
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,2.945875384795231
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,0.10910649573315667
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,3,ser_86 + pro_psg + pro_nm,0.08572653236176596
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,masked trees,4,ser_86 + pro_psg + pro_nm + espar,0.023379963371390717
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,9,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori + dimess_2,45.628666336843594
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,8,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib + ori,25.348081136476075
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,6,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre,10.414163545126865
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,5,ser_86 + pro_psg + pro_nm + espar + esspre_fr,7.375079510919499
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,7,ser_86 + pro_psg + pro_nm + espar + esspre_fr + esspre + lib,6.03929606332603
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,3,ser_86 + pro_psg + pro_nm,3.8341932292034775
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,4,ser_86 + pro_psg + pro_nm + espar,1.3393172662378965
+2012,ser_86 > pro_psg > pro_nm > espar > esspre_fr > esspre > lib > ori > dimess_2,reference trees,1,ser_86,0.021202911866563007
+2012,regn,masked trees,1,regn,100.0
+2012,regn,reference trees,1,regn,99.98939854406672
+2012,regn,reference trees,0,global mean,0.010601455933281503
