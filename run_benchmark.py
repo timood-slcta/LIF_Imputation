@@ -23,11 +23,30 @@ from src.rules import impute_with_reference_rules
 CONSTANT_METHODS = ("mean", "median", "most_frequent")  # use no predictor: run once
 
 
+def say(message: str) -> None:
+    """Progress line with the clock time, shown immediately."""
+    print(f"[{time.strftime('%H:%M:%S')}] {message}", flush=True)
+
+
+def duration(seconds: float) -> str:
+    minutes, secs = divmod(int(seconds), 60)
+    hours, minutes = divmod(minutes, 60)
+    return f"{hours}h{minutes:02d}m{secs:02d}s" if hours else f"{minutes}m{secs:02d}s"
+
+
 def run(args: argparse.Namespace) -> None:
     runs = args.output_dir / "runs"
     runs.mkdir(parents=True, exist_ok=True)
     failures = []
+    began = time.perf_counter()
+    constants = [m for m in args.methods if m in CONSTANT_METHODS]
+    others = [m for m in args.methods if m not in CONSTANT_METHODS]
+    blocks = len(args.years) * len(args.masks) * len(args.targets)
+    block = 0
+    say(f"{blocks} blocks (year x mask x target), {len(constants) + len(args.encodings) * len(others)} "
+        f"model runs per block{' + reference rules' if args.rules else ''}")
     for year in args.years:
+        say(f"Loading year {year}...")
         frame, _ = load_year(year, args.data_dir, args.mask_dir)
         for mask_number in args.masks:
             mask_col = f"is_ref_{mask_number}"
@@ -36,10 +55,21 @@ def run(args: argparse.Namespace) -> None:
                 y = pd.to_numeric(subset[target], errors="coerce")
                 masked = pd.to_numeric(subset[mask_col], errors="coerce").eq(0)
 
-                def record(encoding, method, predict):
+                block += 1
+                say(f"Block {block}/{blocks}: year {year}, mask {mask_number}, target {target} "
+                    f"({int(masked.sum())} trees to impute, elapsed {duration(time.perf_counter() - began)})")
+                done = 0
+                total = len(constants) + len(args.encodings) * len(others)
+
+                def record(encoding, method, predict, counted=True):
+                    nonlocal done
+                    done += counted
+                    label = f"  {f'{done}/{total}' if counted else 'rule':>7}  {encoding} | {method}"
                     path = runs / f"{year}_m{mask_number}_{target}_{encoding}_{method}.csv"
                     if path.exists():
+                        say(f"{label}: already done, skipped")
                         return
+                    say(f"{label}: running...")
                     started = time.perf_counter()
                     try:
                         prediction = predict()
@@ -47,6 +77,7 @@ def run(args: argparse.Namespace) -> None:
                     except Exception as error:  # keep going, but report
                         logging.exception("Failed: %s", path.stem)
                         failures.append({"run": path.stem, "error": f"{type(error).__name__}: {error}"})
+                        say(f"{label}: FAILED ({type(error).__name__}: {error})")
                         return
                     row = {"year": year, "mask": mask_number, "target": target, "encoding": encoding,
                            "method": method, **result, "seconds": time.perf_counter() - started}
@@ -57,17 +88,19 @@ def run(args: argparse.Namespace) -> None:
                     pd.DataFrame({"y_true": y.to_numpy(float)[selected],
                                   "y_pred": prediction[selected]}).to_csv(saved, index=False)
                     pd.DataFrame([row]).to_csv(path, index=False)
+                    say(f"{label}: MAE {row['MAE']:.4g} in {row['seconds']:.1f}s")
 
                 if args.rules:
+                    say("  Computing reference rules...")
                     rules = impute_with_reference_rules(subset, target, mask_col)
                     for method, prediction in rules.items():
-                        record("independent", method, lambda p=prediction: p)
-                for method in [m for m in args.methods if m in CONSTANT_METHODS]:
+                        record("independent", method, lambda p=prediction: p, counted=False)
+                for method in constants:
                     record("independent", method,
                            lambda: impute_target(subset[[]], y.mask(masked), method))
                 for encoding in args.encodings:
                     X = None
-                    for method in [m for m in args.methods if m not in CONSTANT_METHODS]:
+                    for method in others:
                         def predict():
                             nonlocal X
                             if X is None:
@@ -79,7 +112,8 @@ def run(args: argparse.Namespace) -> None:
     if files:
         pd.concat(map(pd.read_csv, files)).to_csv(args.output_dir / "metrics.csv", index=False)
     pd.DataFrame(failures, columns=["run", "error"]).to_csv(args.output_dir / "failures.csv", index=False)
-    logging.warning("%d results in %s, %d failures", len(files), args.output_dir, len(failures))
+    say(f"Finished in {duration(time.perf_counter() - began)}: {len(files)} results in "
+        f"{args.output_dir}, {len(failures)} failures")
 
 
 def main() -> None:
